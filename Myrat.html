@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tk">
+<head>
+    <meta charset="UTF-8">
+    <title>Myratberdiniň sahypasy</title>
+    <style>
+        /* Стили для всей страницы */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center; /* по горизонтали */
+            align-items: center;     /* по вертикали */
+            background: linear-gradient(135deg, #1e90ff, #00bfff); /* красивый градиент */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Контейнер для текста */
+        .container {
+            text-align: center;
+            color: #fff;
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.3);
+        }
+
+        h1 {
+            font-size: 4em; /* большой заголовок */
+            margin: 0;
+        }
+
+        p {
+            font-size: 2em; /* чуть меньше для приветствия */
+            margin-top: 20px;
+        }
+
+        /* Анимация плавного появления */
+        .container {
+            opacity: 0;
+            animation: fadeIn 2s forwards;
+        }
+
+        @keyframes fadeIn {
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Myratberdi</h1>
+        <p>Hoş geldiňiz!</p>
+    </div>
+</body>
+</html>
